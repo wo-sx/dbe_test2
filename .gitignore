@@ -3,3 +3,6 @@
 
 #Zwischenspeicher-Ordnet
 cache/
+
+#Protokolle
+*.log
