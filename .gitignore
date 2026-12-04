@@ -1,0 +1,5 @@
+#temporaere Dateien
+*.tmp
+
+#Zwischenspeicher-Ordnet
+cache/
